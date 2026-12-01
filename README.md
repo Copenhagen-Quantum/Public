@@ -35,14 +35,6 @@ Interactive visual explainers for quantum computing applications in financial se
 | [ABC Bank — Finance console](investor/CoQu_QAD_Finance_Console_ABC_Bank_v1.5.html) | Quantum anomaly detection console: banking, payments and insurance-claims fraud |
 | [ABC Telecom — Fibre console](investor/CoQu_QAD_Fibre_Console_ABC_Telecom_v1.5.html) | Quantum anomaly detection console: fibre-network monitoring |
 
-### Quantum Credit Scoring
-
-| Explainer | Description |
-|-----------|-------------|
-| [Credit Scoring Explainer](quantum_credit_explainer.html) | 15-scene quantum credit scoring pipeline |
-| [3D Customer Clusters](quantum_credit_3d.html) | Interactive 3D cluster visualisation (Three.js) |
-| [Credit Transitions](quantum_credit_transition.html) | 3D particle transition visualisation (Three.js) |
-
 ## Technology
 
 - HTML5 Canvas 2D / Three.js for 3D visualisations
